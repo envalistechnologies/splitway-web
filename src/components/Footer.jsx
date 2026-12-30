@@ -43,6 +43,11 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link to="/terms" className="hover:text-spruce transition-colors">
+                    Terms of Use
+                  </Link>
+                </li>
+                <li>
                   <Link to="/privacy-policy#account-deletion" className="hover:text-spruce transition-colors">
                     Data & Account Deletion
                   </Link>

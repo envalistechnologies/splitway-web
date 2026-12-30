@@ -160,13 +160,21 @@ export default function PrivacyPolicyPage() {
           <p className="mt-2 text-sm leading-relaxed text-inkMuted">
             For privacy questions, data-rights requests, legal notices, grievances (including under India’s DPDP Act / IT Rules), or app support, contact {COMPANY_NAME}:
           </p>
-          <a
-            href={`mailto:${SUPPORT_EMAIL}`}
-            className="mt-4 inline-flex items-center gap-2 rounded-xl bg-spruce px-5 py-3 text-sm font-bold text-white shadow-soft transition-colors hover:bg-spruce-dark"
-          >
-            <Mail className="h-4 w-4" />
-            <span className="break-all">{SUPPORT_EMAIL}</span>
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href={`mailto:${SUPPORT_EMAIL}`}
+              className="mt-4 inline-flex items-center gap-2 rounded-xl bg-spruce px-5 py-3 text-sm font-bold text-white shadow-soft transition-colors hover:bg-spruce-dark"
+            >
+              <Mail className="h-4 w-4" />
+              <span className="break-all">{SUPPORT_EMAIL}</span>
+            </a>
+            <Link
+              to="/terms"
+              className="mt-4 inline-flex items-center gap-2 rounded-xl border border-line bg-canvas px-5 py-3 text-sm font-semibold text-spruce transition-colors hover:bg-mint"
+            >
+              Terms of Use
+            </Link>
+          </div>
         </section>
       </div>
     </div>
